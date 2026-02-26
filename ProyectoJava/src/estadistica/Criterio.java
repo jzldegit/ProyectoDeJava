@@ -1,0 +1,5 @@
+package estadistica;
+
+public enum Criterio {
+	MAYORNUMEROHABITANTES, MENORNUMEROHABITANTES, NOMBREMASLARGO
+}
